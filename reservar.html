@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Reserva tu cita · El Barbero Pelao</title>
+  <meta name="description" content="Reserva tu cita en El Barbero Pelao: elige servicio, tienda, día y hora en pocos pasos.">
+  <meta name="theme-color" content="#0F0C08">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/icono-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-pagina="reservar">
+  <div id="cabecera"></div>
+
+  <main id="contenido" class="reserva">
+    <div class="contenedor">
+      <div class="reserva__cab">
+        <h1>Reserva tu cita</h1>
+        <div class="pestanas" role="tablist" aria-label="Reservas">
+          <button class="pestana" type="button" role="tab" id="tab-nueva" aria-controls="vista-nueva" aria-selected="true">Nueva cita</button>
+          <button class="pestana" type="button" role="tab" id="tab-mis" aria-controls="vista-mis" aria-selected="false" tabindex="-1">Mis citas<span id="n-citas"></span></button>
+        </div>
+      </div>
+
+      <div class="aviso" id="aviso-prueba" hidden></div>
+
+      <!-- Nueva cita -->
+      <section id="vista-nueva" role="tabpanel" aria-labelledby="tab-nueva">
+        <p class="paso-actual" id="paso-actual"></p>
+        <ol class="pasos" id="pasos" aria-label="Pasos de la reserva"></ol>
+        <div class="progreso" id="progreso" aria-hidden="true"><div class="progreso__barra" id="barra"></div></div>
+
+        <div class="reserva__grid" id="grid-reserva">
+          <div class="panel-paso" id="panel"></div>
+          <aside class="resumen" id="resumen" aria-label="Resumen de tu cita"></aside>
+        </div>
+      </section>
+
+      <!-- Mis citas -->
+      <section id="vista-mis" role="tabpanel" aria-labelledby="tab-mis" hidden>
+        <div id="lista-citas"></div>
+      </section>
+    </div>
+  </main>
+
+  <div id="pie"></div>
+
+  <script src="data/negocio.js"></script>
+  <script src="data/productos.js"></script>
+  <script src="script.js"></script>
+  <script src="js/reservar.js"></script>
+</body>
+</html>

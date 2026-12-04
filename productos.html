@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Productos para el cabello y la barba · El Barbero Pelao</title>
+  <meta name="description" content="Pomadas, ceras, productos para barba y herramientas que usamos en El Barbero Pelao. Disponibles en nuestras tiendas de Lima.">
+  <meta name="theme-color" content="#0F0C08">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/icono-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-pagina="productos">
+  <div id="cabecera"></div>
+
+  <main id="contenido">
+    <header class="pagina-cab">
+      <div class="contenedor">
+        <h1>Productos</h1>
+        <p class="lead">Lo que usamos en la silla, para que lo uses en casa: cabello, barba y herramientas.</p>
+      </div>
+    </header>
+
+    <section class="sec" aria-label="Catálogo de productos">
+      <div class="contenedor">
+        <div class="toolbar">
+          <div class="toolbar__fila">
+            <div class="buscador">
+              <span id="ico-buscar"></span>
+              <label class="sr" for="q">Buscar producto</label>
+              <input class="input" id="q" type="search" placeholder="Buscar producto" autocomplete="off" enterkeyhint="search">
+            </div>
+            <div>
+              <label class="sr" for="orden">Ordenar por</label>
+              <select class="select" id="orden">
+                <option value="rel">Orden sugerido</option>
+                <option value="menor">Precio: menor a mayor</option>
+                <option value="mayor">Precio: mayor a menor</option>
+                <option value="az">Nombre: A a Z</option>
+              </select>
+            </div>
+          </div>
+          <div class="chips" id="chips" role="group" aria-label="Filtrar por categoría"></div>
+        </div>
+
+        <p class="resultado-n" id="n" role="status" aria-live="polite"></p>
+        <div class="pgrid" id="grid"></div>
+        <p class="nota" id="nota"></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="pie"></div>
+
+  <script src="data/negocio.js"></script>
+  <script src="data/productos.js"></script>
+  <script src="script.js"></script>
+  <script src="js/productos.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Quiénes somos · El Barbero Pelao</title>
+  <meta name="description" content="Conoce a El Barbero Pelao: nuestra historia, misión, visión y valores. Tres tiendas en Lima con cortes, peinados y productos para el cabello.">
+  <meta name="theme-color" content="#0F0C08">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/icono-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-pagina="nosotros">
+  <div id="cabecera"></div>
+
+  <main id="contenido">
+    <header class="pagina-cab">
+      <div class="contenedor">
+        <h1>Quiénes somos</h1>
+        <p class="lead">Un buen corte hace más que arreglar el cabello: te cambia el día.</p>
+      </div>
+    </header>
+
+    <section class="sec" aria-label="Nuestra historia">
+      <div class="contenedor nos-grid">
+        <div class="prosa">
+          <p>En <strong>El Barbero Pelao</strong> creemos que un buen corte hace más que arreglar el cabello. Te cambia el día. Salir de la silla con la cabeza en alto, sintiéndote tú mismo y en tu mejor versión, es lo que nos mueve cada mañana.</p>
+          <p>Somos una barbería limeña, abierta desde <span id="desde">2023</span>, con <strong>tres tiendas en Lima</strong>, donde cada persona que cruza la puerta es recibida como si fuera de la casa. Aquí encuentras cortes, peinados y un buen rato de conversación.</p>
+          <p>Además, en nuestras tiendas puedes llevarte los <strong>productos para el cabello</strong> que usamos y recomendamos, para que el resultado dure mucho más allá de la visita.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:8px">
+            <a class="btn btn--oro" href="reservar.html">Reservar cita</a>
+            <a class="btn btn--borde" href="productos.html">Ver productos</a>
+          </div>
+        </div>
+        <figure class="nos-foto">
+          <img src="assets/img/servicio-barba.jpg" width="1400" height="975" alt="Un barbero con tirantes recorta con tijera la barba de un cliente" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <section class="sec sec--papel" aria-label="Misión y visión">
+      <div class="contenedor mv">
+        <div>
+          <h2>Nuestra misión</h2>
+          <p>Ofrecer cortes y peinados de calidad, con atención cercana y honesta, para que cada cliente se sienta cómodo, escuchado y orgulloso de su look. Acompañamos tu estilo con productos confiables para que lo cuides en casa.</p>
+        </div>
+        <div>
+          <h2>Nuestra visión</h2>
+          <p>Ser la barbería de confianza de Lima: la que recomiendas a tu hermano, a tu amigo o a tu hijo, y a la que siempre quieres volver.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="t-valores">
+      <div class="contenedor">
+        <div class="sec__cab"><h2 id="t-valores">Nuestros valores</h2></div>
+        <div class="valores">
+          <div class="valor"><h3>Cercanía</h3><p>Te tratamos como a un amigo, no como a un número en la agenda.</p></div>
+          <div class="valor"><h3>Calidad</h3><p>Cada corte se hace con cuidado, técnica y atención al detalle.</p></div>
+          <div class="valor"><h3>Honestidad</h3><p>Te decimos lo que mejor te queda y lo que mejor te conviene, sin adornos.</p></div>
+          <div class="valor"><h3>Respeto</h3><p>Por tu tiempo, por tu estilo y por quien eres.</p></div>
+          <div class="valor"><h3>Pasión por el oficio</h3><p>Nos encanta lo que hacemos, y se nota en cada resultado.</p></div>
+          <div class="valor"><h3>Comunidad</h3><p>Somos parte de los barrios de Lima donde estamos, y queremos que nuestras tiendas sean un lugar donde se siente bien estar.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec--tinta2" id="tiendas" aria-labelledby="t-tiendas">
+      <div class="contenedor">
+        <div class="sec__cab"><h2 id="t-tiendas">Nuestras tiendas</h2></div>
+        <div id="fichas"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="pie"></div>
+
+  <script src="data/negocio.js"></script>
+  <script src="data/productos.js"></script>
+  <script src="script.js"></script>
+  <script src="js/nosotros.js"></script>
+</body>
+</html>

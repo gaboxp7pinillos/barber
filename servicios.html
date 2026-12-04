@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Servicios y precios · El Barbero Pelao</title>
+  <meta name="description" content="Cortes, barba, afeitado con navaja, peinados y color en El Barbero Pelao, Lima. Mira precios y reserva tu cita.">
+  <meta name="theme-color" content="#0F0C08">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/icono-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-pagina="servicios">
+  <div id="cabecera"></div>
+
+  <main id="contenido">
+    <header class="pagina-cab">
+      <div class="contenedor">
+        <h1>Servicios y precios</h1>
+        <p class="lead">Elige lo que necesitas y reserva tu horario. Los precios están en soles.</p>
+      </div>
+    </header>
+
+    <section class="sec" aria-label="Lista de servicios">
+      <div class="contenedor">
+        <div class="srv-lista" id="lista"></div>
+        <p class="nota" id="nota"></p>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="t-cta">
+      <div class="contenedor cta__in">
+        <div>
+          <h2 id="t-cta">¿Listo para tu corte?</h2>
+          <p class="lead">Elige tienda, día y hora en pocos pasos.</p>
+          <div class="cta__acc">
+            <a class="btn btn--oro btn--lg" href="reservar.html">Reservar cita</a>
+            <a class="btn btn--borde btn--lg" href="productos.html">Ver productos</a>
+          </div>
+        </div>
+        <img class="cta__logo" src="assets/img/logo.png" width="236" height="250" alt="" loading="lazy" decoding="async">
+      </div>
+    </section>
+  </main>
+
+  <div id="pie"></div>
+
+  <script src="data/negocio.js"></script>
+  <script src="data/productos.js"></script>
+  <script src="script.js"></script>
+  <script src="js/servicios.js"></script>
+</body>
+</html>

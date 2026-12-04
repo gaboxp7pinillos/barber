@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>El Barbero Pelao · Barbería en Lima · Reserva tu cita</title>
+  <meta name="description" content="Barbería con tres tiendas en Lima: cortes, peinados y artículos para el cabello. Reserva tu cita en línea.">
+  <meta name="theme-color" content="#0F0C08">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/icono-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-pagina="inicio">
+  <div id="cabecera"></div>
+
+  <main id="contenido">
+    <!-- Entrada: titular + reserva rápida que funciona desde el primer vistazo -->
+    <section class="hero" aria-labelledby="t-hero">
+      <div class="contenedor hero__grid">
+        <div class="hero__txt">
+          <h1 id="t-hero">Cortes con <em>carácter.</em> Citas sin&nbsp;esperas.</h1>
+          <p class="lead entra">Tres tiendas en Lima, barberos que escuchan y productos para mantener tu estilo en casa. Elige tu horario en pocos pasos.</p>
+
+          <form class="rapida entra" id="form-rapida" aria-labelledby="t-rapida" novalidate>
+            <p class="rapida__tit" id="t-rapida"><span id="ico-cal"></span>Reserva tu turno</p>
+            <div class="rapida__fila">
+              <div class="campo">
+                <label class="campo__lbl" for="r-servicio">Servicio</label>
+                <select class="select" id="r-servicio" name="servicio"></select>
+              </div>
+              <div class="campo">
+                <label class="campo__lbl" for="r-tienda">Tienda</label>
+                <select class="select" id="r-tienda" name="tienda"></select>
+              </div>
+            </div>
+            <div class="turnos-rapidos" aria-live="polite">
+              <p class="turnos-rapidos__lbl" id="r-lbl"></p>
+              <div class="turnos-rapidos__fila" id="r-turnos"></div>
+            </div>
+            <a class="btn btn--oro btn--bloque btn--lg" id="r-ir" href="reservar.html">Ver todos los horarios</a>
+          </form>
+        </div>
+
+        <div class="hero__foto entra-foto">
+          <img src="assets/img/hero-barbero.jpg" width="1000" height="1500" alt="Un barbero perfila con máquina la barba de un cliente" fetchpriority="high" decoding="async">
+        </div>
+      </div>
+    </section>
+    <div class="franja" aria-hidden="true"></div>
+
+    <!-- Tiendas con estado en vivo -->
+    <section class="sec" aria-labelledby="t-tiendas">
+      <div class="contenedor">
+        <div class="sec__cab">
+          <h2 id="t-tiendas">Elige tu tienda</h2>
+          <a class="enlace-flecha" href="nosotros.html#tiendas">Ver horarios completos <span data-ico="flecha"></span></a>
+        </div>
+        <div class="tiendas-lista" id="lista-tiendas"></div>
+      </div>
+    </section>
+
+    <!-- Cinta animada con los servicios (decorativa) -->
+    <div class="cinta" id="cinta" aria-hidden="true"><div class="cinta__pista"></div></div>
+
+    <!-- Servicios -->
+    <section class="sec sec--tinta2" aria-labelledby="t-servicios">
+      <div class="contenedor">
+        <div class="sec__cab">
+          <h2 id="t-servicios">Lo que hacemos</h2>
+          <a class="enlace-flecha" href="servicios.html">Todos los servicios y precios <span data-ico="flecha"></span></a>
+        </div>
+        <div class="bento" id="bento"></div>
+      </div>
+    </section>
+
+    <!-- Productos destacados -->
+    <section class="sec sec--papel" aria-labelledby="t-productos">
+      <div class="contenedor">
+        <div class="sec__cab">
+          <h2 id="t-productos">Para que tu estilo dure</h2>
+          <a class="enlace-flecha" href="productos.html">Ver todos los productos <span data-ico="flecha"></span></a>
+        </div>
+        <div class="pgrid" id="destacados"></div>
+      </div>
+    </section>
+
+    <!-- Estilos -->
+    <section class="sec" aria-labelledby="t-estilos">
+      <div class="contenedor">
+        <div class="sec__cab">
+          <h2 id="t-estilos">Estilo que se nota</h2>
+        </div>
+        <div class="galeria">
+          <figure><img src="assets/img/retrato-1.jpg" width="640" height="640" alt="Hombre de barba canosa con peinado clásico, sentado en un sillón de barbería" loading="lazy" decoding="async"></figure>
+          <figure><img src="assets/img/retrato-2.jpg" width="640" height="640" alt="Joven con corte degradado y peinado hacia un lado" loading="lazy" decoding="async"></figure>
+          <figure><img src="assets/img/retrato-3.jpg" width="640" height="640" alt="Hombre con sombrero y barba larga, de perfil bajo una luz cálida" loading="lazy" decoding="async"></figure>
+          <figure><img src="assets/img/maquina-vintage.jpg" width="788" height="1400" alt="Máquina patillera con acabado metálico grabado" loading="lazy" decoding="async"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cierre -->
+    <section class="cta" aria-labelledby="t-cta">
+      <div class="contenedor cta__in">
+        <div>
+          <h2 id="t-cta">Tu silla te espera</h2>
+          <p class="lead">Reserva en línea y llega a la hora. Sin llamadas ni filas.</p>
+          <div class="cta__acc">
+            <a class="btn btn--oro btn--lg" href="reservar.html">Reservar cita</a>
+            <a class="btn btn--borde btn--lg" href="servicios.html">Ver servicios</a>
+          </div>
+        </div>
+        <img class="cta__logo" src="assets/img/logo.png" width="236" height="250" alt="" loading="lazy" decoding="async">
+      </div>
+    </section>
+  </main>
+
+  <div id="pie"></div>
+
+  <script src="data/negocio.js"></script>
+  <script src="data/productos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
